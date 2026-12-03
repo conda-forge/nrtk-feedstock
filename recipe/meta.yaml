@@ -1,5 +1,5 @@
 {% set name = "nrtk" %}
-{% set version = "1.1.1" %}
+{% set version = "1.1.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/nrtk-{{ version }}.tar.gz
-  sha256: 56408755e19bfdb01fd364f236bc6d8b75df29757dac7de85f2b50128791bde6
+  sha256: 1fa3a430a9c2ce0302135b138ffc067dd32d23496e1536ee182ed2923fd74337
 
 build:
   noarch: python
